@@ -2,7 +2,7 @@ Los dispositivos que estamos simulando en packet tracer son una SoC y un router 
 
 La funcion de cada nodo diferente es recopilar la misma informacion que consiste en las variables ambientales y comunicarla hacia el web server principal para luego ahi mostrarla en el Dashboard.
 
-gateway...
+En Cisco usamos muchos gateways ya que en ves de routers (usamos routers porque no estan las antenitas) vamos a usar antenas de NB-IoT o LTeM.
 
 El sistema esta conectado a internet por medio de MQTTS la cual es MQTT pero usando TLS para un handshake seguro.
 
