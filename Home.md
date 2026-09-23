@@ -4,8 +4,7 @@ En esta ocasión, el objetivo del taller es diseñar una arquitectura que solven
 Después de diseñarla, se debe representar el modelo en Cisco Packet Tracer con implementación funcional de MQTT, el servidor web y el dashboard que refleja los datos de los sitios de percepción.
 
 La documentación del desarrollo de este projecto se distribuirá de la siguiente manera:
-- Repaso al diseño
-- Descripción del ecosistema IoT
+- Repaso al diseño y descripción del ecosistema IoT
 - Protocolos de comunicación usados.
 - Documentación breve de la validación de la arquitectura en CPT
 - Tests de conectividad
